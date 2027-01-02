@@ -3,7 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { Providers } from "./providers";
+import { Providers } from "@/providers/ThemeProvider";
 
 const inter = Inter({
   variable: "--font-inter",

@@ -14,10 +14,10 @@
 }
 
 [data-theme="dark"] {
-  --bg: #000000;
-  --surface: #121212;
-  --text: #fafafa;
-  --text-muted: #a1a1aa;
+  --bg: #0f172a;
+  --surface: #1f273a;
+  --text: #ddd;
+  --text-muted: #a6a6a6;
   --border: #27272a;
   --primary: #3b82f6;
   --primary-hover: #60a5fa;
